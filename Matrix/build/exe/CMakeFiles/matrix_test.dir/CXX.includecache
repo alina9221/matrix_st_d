@@ -1,0 +1,24 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/matrix.h
+iostream
+-
+vector
+-
+stdexcept
+-
+cmath
+-
+
+/home/alinochka/Desktops/Desktop1/Matrix/exe/main.cpp
+iostream
+-
+matrix.h
+/home/alinochka/Desktops/Desktop1/Matrix/exe/matrix.h
+

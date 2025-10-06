@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -O3 -DNDEBUG  -shared -Wl,-soname,libmatrix.so.1 -o libmatrix.so.1.0.0 CMakeFiles/matrix.dir/__/src/matrix.cpp.o 

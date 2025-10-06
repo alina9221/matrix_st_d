@@ -1,0 +1,8 @@
+/home/alinochka/Desktops/Desktop1/Matrix/build/CMakeFiles/rebuild_cache.dir
+/home/alinochka/Desktops/Desktop1/Matrix/build/CMakeFiles/edit_cache.dir
+/home/alinochka/Desktops/Desktop1/Matrix/build/lib/CMakeFiles/rebuild_cache.dir
+/home/alinochka/Desktops/Desktop1/Matrix/build/lib/CMakeFiles/edit_cache.dir
+/home/alinochka/Desktops/Desktop1/Matrix/build/lib/CMakeFiles/matrix.dir
+/home/alinochka/Desktops/Desktop1/Matrix/build/exe/CMakeFiles/rebuild_cache.dir
+/home/alinochka/Desktops/Desktop1/Matrix/build/exe/CMakeFiles/edit_cache.dir
+/home/alinochka/Desktops/Desktop1/Matrix/build/exe/CMakeFiles/matrix_test.dir
